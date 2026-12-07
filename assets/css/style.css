@@ -373,6 +373,9 @@ header .social-icons  a:hover{
   .about .wdd {
     position: absolute;
     max-width: 100%;
+    border: 5px solid var(--accent-color);
+    padding: 8px;
+    background-color: var(--default-color);
 }
   
 .about .academic {
@@ -419,8 +422,9 @@ header .social-icons  a:hover{
 
 .about .techImg img{
     width: 500px;
-    height: 350px;
+    height: 400px;
     margin-right: 70px;
+    filter: drop-shadow(0 10px 10px #585858);
 }
 
 @media (max-width: 1399px) {
@@ -550,24 +554,22 @@ header .social-icons  a:hover{
 
 /* ----- COTACT RIBBON ------- */
 .ribbon{
-    background-image: url("../img/ribbon bg.png");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
     color: var(--default-color);
+    border-top: 10px solid var(--accent-color);
+    border-bottom: 10px solid var(--accent-color);
 }
 .ribbon .ribbonBtn{
-    background-color: var(--contrast-color-start);
+    background-color: var(--accent-color);
     width: 250px;
     padding: 10px 20px;
-    color: var(--default-color);
+    color: var(--contrast-color-start);
     border-radius: 20px;
     font-size: 30px;
 }
 
 .ribbon .ribbonBtn:hover{
     background-color: var(--hover-color);
-    color: var(--contrast-color-start);
+    color: var(--default-color);
 }
 
 @media (max-width: 768px){
